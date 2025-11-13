@@ -1,0 +1,316 @@
+[
+  {
+    "ContainingType": "TaxiApi.Controllers.AdminController",
+    "Method": "GetAllUsers",
+    "RelativePath": "admin/allUsers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.AdminController",
+    "Method": "AttachDriverToRide",
+    "RelativePath": "admin/attachDriverToRide",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rideId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "driverId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.AdminController",
+    "Method": "DeleteUserById",
+    "RelativePath": "admin/deleteUser",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.AdminController",
+    "Method": "GetList",
+    "RelativePath": "admin/getRidesList",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.AdminController",
+    "Method": "RefundRide",
+    "RelativePath": "admin/refundRide",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.AdminController",
+    "Method": "Register",
+    "RelativePath": "admin/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "TaxiApi.Controllers.DTO.RegisterAdminDto",
+        "IsRequired": true
+      },
+      {
+        "Name": "secretKey",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.AdminController",
+    "Method": "GetUserById",
+    "RelativePath": "admin/userById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.DriverController",
+    "Method": "AcceptRide",
+    "RelativePath": "drivers/acceptRide",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rideId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.DriverController",
+    "Method": "GetDrivesList",
+    "RelativePath": "drivers/drives",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.DriverController",
+    "Method": "MarkAsFinished",
+    "RelativePath": "drivers/markAsFinished",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rideId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.RidesController",
+    "Method": "CancelRide",
+    "RelativePath": "rides/cancel",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.RidesController",
+    "Method": "CreateRide",
+    "RelativePath": "rides/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "TaxiApi.Controllers.DTO.CreateRideDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.RidesController",
+    "Method": "GetById",
+    "RelativePath": "rides/getById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.RidesController",
+    "Method": "GetList",
+    "RelativePath": "rides/getList",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.RidesController",
+    "Method": "GetListWithoutDriver",
+    "RelativePath": "rides/getListWithoutDriver",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.RidesController",
+    "Method": "PayRide",
+    "RelativePath": "rides/pay",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.UserController",
+    "Method": "GetLocation",
+    "RelativePath": "user/getLocation",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.UserController",
+    "Method": "UpdateLocation",
+    "RelativePath": "user/location",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newLocation",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.UserController",
+    "Method": "LoggedInUser",
+    "RelativePath": "user/loggedInUser",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.UserController",
+    "Method": "Logout",
+    "RelativePath": "user/logout",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.UserController",
+    "Method": "Register",
+    "RelativePath": "user/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "TaxiApi.Controllers.DTO.RegisterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApi.Controllers.UserController",
+    "Method": "SignIn",
+    "RelativePath": "user/signin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "TaxiApi.Controllers.DTO.SignInDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

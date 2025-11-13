@@ -1,0 +1,6 @@
+@TaxiApi_HostAddress = http://localhost:5194
+
+GET {{TaxiApi_HostAddress}}/taxi/
+Accept: application/json
+
+###
